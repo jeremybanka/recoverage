@@ -42,7 +42,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "2.6.9",
 		"@changesets/cli": "3.0.3",
-		"@changesets/config": "4.0.1",
+		"@changesets/config": "4.1.0",
 		"@correctlyjs/schemars": "0.0.6",
 		"@dprint/biome": "0.15.8",
 		"@dprint/markdown": "0.29.0",
