@@ -10,7 +10,7 @@
         "@changesets/config": "4.1.0",
         "@correctlyjs/schemars": "0.0.6",
         "@dprint/biome": "0.15.8",
-        "@dprint/markdown": "0.29.0",
+        "@dprint/markdown": "0.29.1",
         "@types/bun": "npm:bun-types@1.4.5",
         "@typescript-eslint/eslint-plugin": "8.74.0",
         "@typescript-eslint/parser": "8.74.0",
@@ -308,7 +308,7 @@
 
     "@dprint/linux-x64-musl": ["@dprint/linux-x64-musl@0.65.0", "", { "os": "linux", "cpu": "x64", "libc": "musl" }, "sha512-8KM8bdLsDd2orYtkBvFFGsL0iNMbckPSIJAQvi/k77qz2uX2i6EokGYP2AzUchNBDsEPypURxcICh6IDRzWNgQ=="],
 
-    "@dprint/markdown": ["@dprint/markdown@0.29.0", "", {}, "sha512-4V6MhdqZrTXFeQAfZWHRf6dKPPlx5JA3iCaT8uu6IbZ9gZpZ1R+NzXysczV2aMT/Uub44tWgljbXgnODs5dqXQ=="],
+    "@dprint/markdown": ["@dprint/markdown@0.29.1", "", {}, "sha512-7X6GRUtZ734SKwl7ti55oI+riLmgyUDsW2YMWQbzFMcVO9GknBc6F5UO+KvClIKOVRzjFvwq3Anr8q35wGgG2A=="],
 
     "@dprint/win32-arm64": ["@dprint/win32-arm64@0.65.0", "", { "os": "win32", "cpu": "arm64" }, "sha512-sdJYY9U1je/K10rgfB+T/W4Bza+pHanvvJt+WWFsS2zaphAU3ZqgaJLbboXykR1sr8BoZoXQmP6FhGZP+1qGEg=="],
 
