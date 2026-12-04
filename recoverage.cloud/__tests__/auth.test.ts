@@ -1,5 +1,6 @@
 import { env } from "cloudflare:test"
 import { XMLParser } from "fast-xml-parser"
+import { generateSignedCookie } from "hono/cookie"
 import { createCoverageMap } from "istanbul-lib-coverage"
 import {
 	downloadCoverageReportFromCloud,
@@ -12,6 +13,33 @@ import { GITHUB_CALLBACK_ENDPOINT } from "../src/env"
 
 afterEach(() => {
 	vi.restoreAllMocks()
+})
+
+test(`GitHub user IDs above the safe integer limit are rejected`, async () => {
+	vi.spyOn(globalThis, `fetch`).mockImplementation(() =>
+		Promise.resolve(
+			new Response(`{"id":9007199254740993,"login":"oversized-id"}`, {
+				headers: { "Content-Type": `application/json` },
+			}),
+		),
+	)
+	const cookie = await generateSignedCookie(
+		`github-access-token`,
+		`oversized-user-id-token`,
+		env.COOKIE_SECRET,
+	)
+	const request = { headers: { Cookie: cookie } }
+
+	const home = await app.request(`/`, request, env)
+	expect(home.status).toBe(200)
+	expect(home.headers.get(`set-cookie`)).toContain(`github-access-token=;`)
+	expect(await home.text()).toContain(`Login with GitHub`)
+
+	const projects = await app.request(`/ui/project`, request, env)
+	expect(projects.status).toBe(500)
+	expect(await projects.json()).toEqual({
+		error: `GitHub returned an unsupported user ID.`,
+	})
 })
 
 test(`authentication flow`, async () => {
