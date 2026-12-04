@@ -48,6 +48,10 @@ app.get(`/`, async (c) => {
 		const { data } = await octokit.request(`GET /user`, {
 			request: { fetch: cachedFetch },
 		})
+		const { id } = data
+		if (typeof id !== `number` || !Number.isSafeInteger(id)) {
+			throw new Error(`GitHub returned an unsupported user ID.`)
+		}
 
 		const db = createDatabase(c.env.DB)
 
@@ -55,11 +59,9 @@ app.get(`/`, async (c) => {
 		let user = await db
 			.select()
 			.from(schema.users)
-			.where(eq(schema.users.id, data.id))
+			.where(eq(schema.users.id, id))
 			.get()
-		user ??= (
-			await db.insert(schema.users).values({ id: data.id }).returning()
-		)[0]
+		user ??= (await db.insert(schema.users).values({ id }).returning())[0]
 
 		console.log(`User`, user)
 
@@ -77,7 +79,7 @@ app.get(`/`, async (c) => {
 				/>
 				<h1>Recoverage</h1>
 				<p>
-					Logged in as {data.login} ({data.id})
+					Logged in as {data.login} ({id})
 				</p>
 				<h2>Your Projects</h2>
 				<div

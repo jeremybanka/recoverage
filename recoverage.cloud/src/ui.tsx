@@ -75,7 +75,7 @@ const uiAuth: MiddlewareHandler<UiEnv> = async (c, next) => {
 	const userRole = maybeUser.role
 
 	c.set(`drizzle`, db)
-	c.set(`githubUserData`, data)
+	c.set(`githubUserData`, { ...data, id: data.id })
 	c.set(`userRole`, userRole)
 
 	await next()
