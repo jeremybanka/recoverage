@@ -9,8 +9,8 @@
         "@changesets/cli": "3.1.0",
         "@changesets/config": "4.1.0",
         "@correctlyjs/schemars": "0.0.6",
-        "@dprint/biome": "0.15.10",
-        "@dprint/markdown": "0.30.1",
+        "@dprint/biome": "0.16.0",
+        "@dprint/markdown": "0.30.2",
         "@types/bun": "npm:bun-types@1.4.5",
         "@typescript-eslint/eslint-plugin": "8.74.0",
         "@typescript-eslint/parser": "8.74.0",
@@ -276,7 +276,7 @@
 
     "@dprint/android-x64": ["@dprint/android-x64@0.66.1", "", { "os": "android", "cpu": "x64" }, "sha512-VTJaEhDihYdC+k7gRuh61uQQ2Sg+6LpByftzsO3jBSkJHHHuBOT955qNb8VLaydnkIK0m0vK4w43rdFnfu5k9Q=="],
 
-    "@dprint/biome": ["@dprint/biome@0.15.10", "", {}, "sha512-ksRNkOYSkG3NNQQJLWxfzzFnPpX2+x9Gpbc5bknk+ubzdM6Djh9Ifem3btSYMRlcvxXXem4CLPXCwF1JpRuLEQ=="],
+    "@dprint/biome": ["@dprint/biome@0.16.0", "", {}, "sha512-+mC7XCeA8vSvOz0ysm8SR21hOp4aekXHiqYaV/NdyFtLDuQVHrovEU0R1X18xDkiiIvmNAe4/3/RzEjXUzamag=="],
 
     "@dprint/darwin-arm64": ["@dprint/darwin-arm64@0.66.1", "", { "os": "darwin", "cpu": "arm64" }, "sha512-c7t0IA5uLzuek1L5xsHqjkBUxACOt1eh1tE9hVgGikAoar8USRoj9b+FimNXPPf6gUKdSUbMn6V6JfLE9usYGw=="],
 
@@ -308,7 +308,7 @@
 
     "@dprint/linux-x64-musl": ["@dprint/linux-x64-musl@0.66.1", "", { "os": "linux", "cpu": "x64", "libc": "musl" }, "sha512-Hec472HVeBKirI48nG04Ue41oUrb3kn2d9GzOvyedJknt0maBiscPJHoOe0Fe4IO5iyq66fXJ/4wrxHGxHZTKQ=="],
 
-    "@dprint/markdown": ["@dprint/markdown@0.30.1", "", {}, "sha512-pEBMCZ3XDnDGemlwOtiMILV6+D5jug/SThMUSm19WkMg/x1SnU0itcf03cdecQc8u4tMugJWKCMAzubOxJhaXw=="],
+    "@dprint/markdown": ["@dprint/markdown@0.30.2", "", {}, "sha512-ywNuW4jHfPujO2Al6aBtizAi10zJ6Aw7iUBJaMlbUgkxhAURJXayIZ6LT3EekJcJ8uSaBiuPusJaqPSm/c3Xcw=="],
 
     "@dprint/win32-arm64": ["@dprint/win32-arm64@0.66.1", "", { "os": "win32", "cpu": "arm64" }, "sha512-Gqwu7lHQ8LRd/N+PAFuCHQcKuXrUtCmaJfkVZ5cwZ40cfmNbF7pa7KcreTN1CuUWzWShE0izAHsBETov4aNtZg=="],
 
