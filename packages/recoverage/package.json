@@ -52,7 +52,7 @@
 	"dependencies": {
 		"@t3-oss/env-core": "0.13.11",
 		"arktype": "3.0.4",
-		"comline": "0.9.3",
+		"comline": "0.9.4",
 		"diff": "9.0.0",
 		"istanbul-lib-coverage": "3.2.2",
 		"istanbul-lib-report": "3.0.1",
@@ -69,7 +69,7 @@
 		"@types/istanbul-reports": "3.0.4",
 		"@types/node": "26.6.11",
 		"@vitest/coverage-istanbul": "5.1.2",
-		"breakage": "0.10.2",
+		"breakage": "0.10.3",
 		"eslint": "10.16.0",
 		"istanbul-lib-instrument": "6.0.3",
 		"recoverage-fixtures": "workspace:*",
