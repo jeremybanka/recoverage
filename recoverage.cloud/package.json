@@ -37,7 +37,7 @@
 	"dependencies": {
 		"arktype": "3.0.6",
 		"drizzle-orm": "0.45.4",
-		"hono": "5.0.0",
+		"hono": "5.0.1",
 		"htmx.org": "4.0.2",
 		"istanbul-lib-coverage": "3.2.2",
 		"jurist": "0.0.15",
