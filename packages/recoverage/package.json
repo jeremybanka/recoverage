@@ -73,7 +73,7 @@
 		"eslint": "10.16.0",
 		"istanbul-lib-instrument": "6.0.3",
 		"recoverage-fixtures": "workspace:*",
-		"tsdown": "0.23.9",
+		"tsdown": "0.23.10",
 		"typescript": "7.0.2",
 		"vite": "8.4.2",
 		"vitest": "5.1.2",
