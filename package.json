@@ -51,7 +51,7 @@
 		"@typescript-eslint/parser": "8.75.0",
 		"correctly": "0.3.3",
 		"cross-env": "10.1.0",
-		"dprint": "0.66.3",
+		"dprint": "0.67.1",
 		"eslint": "10.17.0",
 		"eslint-plugin-import-x": "4.20.1",
 		"eslint-plugin-simple-import-sort": "14.0.0",
