@@ -8,9 +8,9 @@
     },
     "https://dprint.dev/schemas/v0.json": {
       "digest": "498dac743cca87c228fbdbaa5d7fa4945d7e445103ca16a9ec5646ee92dddf3f",
-      "discoveredAt": "2026-12-14T13:00:21.703Z",
+      "discoveredAt": "2026-12-15T08:40:25.844Z",
       "packages": {
-        "@dprint/biome": "0.16.1",
+        "@dprint/biome": "0.16.2",
         "@dprint/markdown": "0.31.1",
         "dprint": "0.67.1"
       }
