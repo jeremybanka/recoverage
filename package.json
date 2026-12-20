@@ -53,7 +53,7 @@
 		"cross-env": "10.1.0",
 		"dprint": "0.67.1",
 		"eslint": "10.17.0",
-		"eslint-plugin-import-x": "4.20.3",
+		"eslint-plugin-import-x": "4.20.4",
 		"eslint-plugin-simple-import-sort": "14.0.0",
 		"jiti": "2.7.0",
 		"knip": "6.57.0",
