@@ -3,6 +3,6 @@ _.path = ["{{config_root}}/node_modules/.bin"]
 
 [tools]
 bun = "1.5.0"
-ni = "30.6.0"
+ni = "30.7.0"
 node = "26.15.1"
 ripgrep = "16.0.0"
