@@ -54,7 +54,7 @@
 		"cloudflare": "7.5.0",
 		"drizzle-kit": "0.31.11",
 		"eslint": "10.17.0",
-		"fast-xml-parser": "5.12.1",
+		"fast-xml-parser": "5.12.2",
 		"recoverage": "workspace:*",
 		"recoverage-fixtures": "workspace:*",
 		"takua": "0.2.3",
