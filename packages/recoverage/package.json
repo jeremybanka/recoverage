@@ -53,7 +53,7 @@
 		"@t3-oss/env-core": "0.13.11",
 		"arktype": "3.0.11",
 		"comline": "0.9.4",
-		"diff": "9.0.0",
+		"diff": "10.0.1",
 		"istanbul-lib-coverage": "3.2.2",
 		"istanbul-lib-report": "3.0.1",
 		"istanbul-reports": "3.2.0",
